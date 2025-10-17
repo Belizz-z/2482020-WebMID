@@ -1,0 +1,128 @@
+<html>
+    <!--
+        Nama    : Belicia Lamerose Sinuhaji
+        NIM     : 2482020
+        Project : Web Mid semester
+    -->
+
+<head>
+    <title> MID Project </title>
+    <link rel="icon" type="Picture/favicon.png" href="favicon.png">
+
+    <style>
+        header {
+        text-align: center;
+        background-color: rgba(107, 214, 182, 0.993);
+        color: #fde05ffd; 
+        padding: 0;
+        }
+
+        body {
+            font-family: monospace;
+            background: rgb(255, 255, 255);
+            padding: 0;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 1.5px solid #00522b;
+            border-radius: 5px;
+            background: rgba(233, 255, 233, 0.993);
+            box-sizing: border-box;
+            transition: border-color 0.3 ease;
+            font-family: monospace;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        input:focus {
+            border-color: rgba(107, 214, 182, 0.993);
+            outline: none;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 12px;
+            background: rgba(107, 214, 182, 0.993);
+            border: none;
+            border-radius: 6px;
+            color:#ffe77cfd;  
+            font-weight: bold;
+            font-family: monospace;
+            font-size: larger;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn:hover {
+            background: rgba(4, 14, 93, 0.993);
+        }
+
+        table {
+        margin: 20px auto;
+        border-collapse: collapse;
+        background-color: #feda37bd; 
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        td {
+        padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <center>
+    <table border="1" width="80%">
+        <tr>
+            <td><a href="index.html"> Homepage </a></td>
+            <td><a href="about.html">About Page</a></td>
+            <td><a href="myHoliday.html">My Holiday</a></td>
+            <td><a href="registration.html">Registration</a></td>
+        </tr>
+
+        <tr>
+            <td colspan="4" style="padding: 40px; border: none; background-color: transparent;"
+                <div class="registration-box">
+                <header class="header">
+                    <h1>Registration</h1>
+                </header>
+                    <form>
+                        
+                        <label for="full name:">Enter your Full Name:</label>
+                            <input type="text" id="fullname" name="fullname" required>
+                        <label for="birth date:">Fill in your Birth Date:</label>
+                            <input type="date" id="birthdate" name="birthdate" required>
+                        <label for="Enter your phone number:">Enter your Phone Number:</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        <label for="Enter your email">Fill in your Email:</label>
+                            <input type="email" id="email" name="email" required>
+                        <label for="Enter your address">Fill in your Address:</label>
+                            <input type="address" name="address" required>
+                        <label for="Enter your town">Enter the name of your Town:</label>
+                            <input type="text" id="town" name="town" required>
+                        <label for="Enter your zipcode">Fill in your Zip Code:</label>
+                            <input type="text" id="zipcode" name="zipcode" required>
+                        <button type="submit" class="btn">Daftar</button>
+
+                    </form>  
+                </div>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="4" align="center"> Belicia Sinuhaji - C - 2025 </td>
+        </tr>
+    </table>
+    </center>
+</body>
+</html>
